@@ -21,7 +21,7 @@
 
         <nav class="flex items-center justify-between px-8 py-4 bg-red-900 shadow-md sticky top-0 z-50">
             <a href="/" class="flex items-center gap-3">
-                <img src="{{ asset('images/LOGO.png') }}" alt="Logo" class="h-10 w-auto">
+                <img src="{{ asset('images/LOGO.PNG') }}" alt="Logo" class="h-10 w-auto">
             </a>
 
             <div class="hidden md:flex space-x-8">
@@ -292,6 +292,7 @@
             </div>
             <div class="text-center text-gray-600 text-sm pt-8 border-t border-gray-800">
                 <p>© {{ date('Y') }} ROMENA | Telkom University. All rights reserved.</p>
+                <p class="text-xs text-gray-500 mt-1">Served by: {{ config('app.server_node') ?: gethostname() }}</p>
             </div>
         </footer>
 

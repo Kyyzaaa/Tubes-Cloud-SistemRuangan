@@ -15,6 +15,8 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    'server_node' => env('SERVER_NODE_NAME') ?: gethostname(),
+
     /*
     |--------------------------------------------------------------------------
     | Application Environment

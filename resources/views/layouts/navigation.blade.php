@@ -4,7 +4,7 @@
             <div class="flex">
                 <div class="shrink-0 flex items-center">
                     <a href="{{ route('home') }}" class="flex items-center gap-3">
-                        <img src="{{ asset('images/LOGO.png') }}" class="block h-10 w-auto" alt="Logo">
+                        <img src="{{ asset('images/LOGO.PNG') }}" class="block h-10 w-auto" alt="Logo">
                     </a>
                 </div>
 
